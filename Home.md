@@ -34,6 +34,7 @@ $ git clone https://github.com/hochob/www.git
 ```
 
 ```sh
+$ mkdir ~/hochob/media/
 $ cd ~/hochob/media/
 $ git clone https://github.com/hochob/DiaDeMuertos.git
 ```
