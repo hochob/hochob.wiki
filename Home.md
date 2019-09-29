@@ -47,3 +47,13 @@ $ git clone https://github.com/hochob/Papirolas.git
 $ git clone https://github.com/hochob/Unidos.git
 $ git clone https://github.com/hochob/VisitorsCenter.git
 ```
+
+## Computer Vision
+
+```sh
+$ docker run --privileged -it --name applications-shopper-gaze-monitor-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev xe1gyq/shopper-gaze-monitor-cpp
+```
+
+```sh
+$ $ docker run --privileged -it --rm --name applications-shopper-mood-monitor-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e DEVICE=gpu xe1gyq/shopper-mood-monitor-cpp
+```
