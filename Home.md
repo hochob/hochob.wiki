@@ -55,5 +55,9 @@ $ docker run --privileged -it --name applications-shopper-gaze-monitor-cpp --dev
 ```
 
 ```sh
-$ $ docker run --privileged -it --rm --name applications-shopper-mood-monitor-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e DEVICE=gpu xe1gyq/shopper-mood-monitor-cpp
+$ docker run --privileged -it --rm --name applications-shopper-mood-monitor-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e DEVICE=gpu xe1gyq/shopper-mood-monitor-cpp
+```
+
+```sh
+$ docker run --privileged -it --rm --name applications-restricted-zone-notifier-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e DEVICE=cpu xe1gyq/restricted-zone-notifier-cpp
 ```
