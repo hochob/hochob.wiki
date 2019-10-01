@@ -63,5 +63,5 @@ $ docker run --privileged -it --rm --name applications-restricted-zone-notifier-
 ```
 
 ```sh
-$ docker run --privileged -it --rm --name applications-parking-lot-counter-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -v /home/user/ich/iikim/openvino/parking-lot-counter-cpp/video/:/home/user/video/ -e DEVICE=cpu -e VIDEO=/home/user/video/MVI_0005.mp4 --entrypoint "/bin/bash" xe1gyq/parking-lot-counter-cpp
+$ /home/user/parking-lot-counter-cpp/build/monitor -m=/home/user/Transportation/object_detection/pedestrian-and-vehicle/mobilenet-reduced-ssd/dldt/pedestrian-and-vehicle-detector-adas-0001.bin -c=/home/user/Transportation/object_detection/pedestrian-and-vehicle/mobilenet-reduced-ssd/dldt/pedestrian-and-vehicle-detector-adas-0001.xml -b=2 -t=0 -i=/home/user/video/MVI_0005.MP4
 ```
