@@ -61,3 +61,7 @@ $ docker run --privileged -it --rm --name applications-shopper-mood-monitor-cpp 
 ```sh
 $ docker run --privileged -it --rm --name applications-restricted-zone-notifier-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e DEVICE=cpu xe1gyq/restricted-zone-notifier-cpp
 ```
+
+```sh
+$ docker run --privileged -it --rm --name applications-parking-lot-counter-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -v /home/user/ich/iikim/openvino/parking-lot-counter-cpp/video/:/home/user/video/ -e DEVICE=cpu -e VIDEO=/home/user/video/MVI_0005.mp4 --entrypoint "/bin/bash" xe1gyq/parking-lot-counter-cpp
+```
