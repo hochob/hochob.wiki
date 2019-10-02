@@ -51,7 +51,7 @@ $ git clone https://github.com/hochob/VisitorsCenter.git
 ## Computer Vision
 
 ```sh
-$ docker run --privileged -it --rm --name applications-restricted-zone-notifier-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e DEVICE=cpu xe1gyq/restricted-zone-notifier-cpp
+$ docker run --privileged -it --rm --name applications-restricted-zone-notifier-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e TARGET=cpu -e DEVICE=1 xe1gyq/restricted-zone-notifier-cpp
 ```
 
 ```sh
