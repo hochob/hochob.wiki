@@ -51,7 +51,7 @@ $ git clone https://github.com/hochob/VisitorsCenter.git
 ## Computer Vision
 
 ```sh
-$ docker run --privileged -it --name applications-shopper-gaze-monitor-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev xe1gyq/shopper-gaze-monitor-cpp
+$ docker run --privileged -it --rm --name applications-shopper-gaze-monitor-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev xe1gyq/shopper-gaze-monitor-cpp
 ```
 
 ```sh
