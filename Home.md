@@ -65,3 +65,7 @@ $ docker run --privileged -it --rm --name applications-shopper-mood-monitor-cpp 
 ```sh
 $ docker run --privileged -it --rm --name applications-parking-lot-counter-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -v /home/user/ich/iikim/openvino/parking-lot-counter-cpp/video/:/home/user/video/ -e DEVICE=cpu -e VIDEO=/home/user/video/MVI_0005.MP4 xe1gyq/parking-lot-counter-cpp -e ENTRANCE=b
 ```
+
+```sh
+$ ffmpeg -i video/VID_20190926_144239339_HDR.mp4 -c:v libx264 -s 1080x720 -preset slow -crf 22 -c:a copy video/output.mp4
+```
