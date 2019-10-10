@@ -51,7 +51,15 @@ $ git clone https://github.com/hochob/VisitorsCenter.git
 ## Computer Vision
 
 ```sh
+$ docker build -t xe1gyq/restricted-zone-notifier-cpp -f Dockerfile.restricted-zone-notifier-cpp .
+```
+
+```sh
 $ docker run --privileged -it --rm --name applications-restricted-zone-notifier-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e TARGET=cpu -e DEVICE=1 xe1gyq/restricted-zone-notifier-cpp
+```
+
+```sh
+$ docker build -t xe1gyq/shopper-gaze-monitor-cpp -f Dockerfile.shopper-gaze-monitor-cpp .
 ```
 
 ```sh
@@ -59,7 +67,15 @@ $ docker run --privileged -it --rm --name applications-shopper-gaze-monitor-cpp 
 ```
 
 ```sh
+$ docker build -t xe1gyq/shopper-mood-monitor-cpp -f Dockerfile.shopper-mood-monitor-cpp .
+```
+
+```sh
 $ docker run --privileged -it --rm --name applications-shopper-mood-monitor-cpp --device /dev/dri:/dev/dri -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix -v /dev:/dev -e TARGET=cpu -e DEVICE=1 xe1gyq/shopper-mood-monitor-cpp
+```
+
+```sh
+$ docker build -t xe1gyq/parking-lot-counter-cpp -f Dockerfile.parking-lot-counter-cpp .
 ```
 
 ```sh
