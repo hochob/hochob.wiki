@@ -33,4 +33,3 @@ user@workstation:~/hochob$ sh setup_media.sh
 ```sh
 user@workstation:~/hochob$ docker-compose up -d
 ```
-
