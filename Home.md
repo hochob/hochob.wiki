@@ -14,22 +14,45 @@ SI:localuser:root
 SI:localuser:user
 ```
 
-```sh
-user@workstation:~$ git clone https://github.com/hochob/hochob.git
-```
+1.  Clone the repo
+ 
+    ```sh
+    user@workstation:~$ git clone https://github.com/hochob/hochob.git
+    ```
 
-```sh
-user@workstation:~$ cd hochob
-```
+2. Move to repo location
+    ```sh
+    user@workstation:~$ cd hochob
+    ```
 
-```sh
-user@workstation:~/hochob$ docker-compose build
-```
+3. Build Docker Compose
+    
+    ```sh
+    user@workstation:~/hochob$ docker-compose build
+    ```
 
-```sh
-user@workstation:~/hochob$ sh setup_media.sh
-```
+4. Download media content
+    
+    ```sh
+    user@workstation:~/hochob$ sh setup_media.sh
+    ```
+
+5. Create secrets file for Home Assistant 
+    
+    ```sh
+    user@workstation:~/hochob$ touch homeassistant/secrets.yaml
+    ```
+
+6. Populate *secrets.yaml* 
+
+    The secrets file content can be found [here](https://github.com/hochob/hochob/wiki/Secrets)
+
+## Running the system
+
+Up the containers
 
 ```sh
 user@workstation:~/hochob$ docker-compose up -d
 ```
+
+    
