@@ -47,6 +47,12 @@ SI:localuser:user
 
     The secrets file content can be found [here](https://github.com/hochob/hochob/wiki/Secrets)
 
+7. Clone stream2chromecast
+
+    ```sh
+    user@workstation:~/hochob$ git clone https://github.com/dohliam/stream2chromecast.git services/streaming/stream2chromecast
+    ```
+
 ## Running the system
 
 Up the containers
