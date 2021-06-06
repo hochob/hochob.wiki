@@ -8,6 +8,9 @@ user@workstation:~$ cd ~/
 ```sh
 user@workstation:~$ xhost +SI:localuser:root
 localuser:root being added to access control list
+```
+
+```sh
 user@workstation:~$ xhost
 access control enabled, only authorized clients can connect
 SI:localuser:root
