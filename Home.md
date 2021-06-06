@@ -68,4 +68,6 @@ Up the containers
 user@workstation:~/hochob$ docker-compose up -d
 ```
 
-    
+## Configuration with V2
+
+    To configure voice services in V2, refer to the [guide](https://github.com/hochob/hochob/wiki/Configuration)
