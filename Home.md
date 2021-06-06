@@ -2,6 +2,10 @@ Welcome to Hochob Wiki!
 # Installation
 
 ```sh
+user@workstation:~$ sudo apt-get install mosquitto mosquitto-clients
+```
+
+```sh
 user@workstation:~$ cd ~/
 ```
 
